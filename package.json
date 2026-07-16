@@ -1,0 +1,16 @@
+{
+  "name": "ca-firm-website",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "test": "node --check script.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^4.3.1"
+  }
+}
